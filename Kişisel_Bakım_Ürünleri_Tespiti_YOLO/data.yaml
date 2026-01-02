@@ -1,0 +1,6 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['deodorant', 'dis_fircasi', 'krem', 'ruj', 'tarak', 'yuz_yikama_jeli']
